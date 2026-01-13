@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+      font-family: "Work Sans", sans-serif;
+}
+.text-primary{
+      color: #FF900E;
+}
+.text-gray{
+      color: #424242;
+}
+.text-light-gray{
+      color: #727272;
+}
+.bg-light{
+      background: rgba(255, 144, 14, 0.1);
+}
+/* ==============shared start=========================== */
+.display-flex{
+      display: flex;
+}
+.navbar, .banner, main{
+      max-width: 1440px;
+      margin: 0 auto;
+}
+
+.section-title{
+      font-size: 2.8rem;
+      font-weight: 700;
+}
+
+/* ==============shared end=========================== */
+.navbar{
+      justify-content: space-between;
+      align-items: center;
+}
+.barnd{
+      font-size: 3rem;
+}
+.nav-iteem{
+      list-style: none;
+      margin-right: 30px;
+}
+.nav-link{
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 26px;
+}
+
+/* --------------------------------banner start------------------------------- */
+.banner-content{
+      max-width: 560px;
+      margin: 0 auto;
+      text-align: center;
+      margin-bottom: 50px;
+}
+.banner-title{
+      font-weight: 700;
+      font-size: 4rem;
+}
+.description{
+      font-size: 1rem;
+      font-weight: 400;
+      color: #727272;
+}
+.primary-btn{
+      background: #FF900E;
+      color: white;
+      padding: 20px 24px;
+      font-size: 1.6rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+}
+.banner-image{
+      width: 100%;
+      /* --------------------------------banner end------------------------------- */
+}
+/* --------------------team and features start------------------------- */
+
+main>section{
+      margin-top: 130px;
+}
+.teams{
+      align-items: center;
+}
+.team-image{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+}
+.our-Features{
+      margin-left: 73px;
+      max-width: 537px;
+}
+
+#part1{
+      font-weight: 500px !important;
+}
+/* --------------------team and features end------------------------- */
+/* --------------------teams will enjoy start------------------------- */
+.fact-container{
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+}
+.fact-card{
+      border: 1px solid #FF900E;
+      width: 240px;
+      height: 204px;
+      border-radius: 8px;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+}
+.fact-number{
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: #424242;
+      margin-top: 5px;
+      margin-bottom: 10px;
+}
+.fact-name{
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-top: 10px;
+}
+.fact-description{
+      max-width: 540px;
+}
+/* --------------------teams will enjoy end------------------------- */
+
+
+
+
+
+
+
+
+
+/* --------------------------------responsive------------------------------- */
+@media screen and (max-width:576px) {
+       .navbar, 
+       .nav-links, 
+       .teams {
+           flex-direction: column;
+      }
+
+      .team-image{
+            grid-template-columns: repeat(1, 1fr);
+      }
+
+      .our-Features{
+            margin-left: 20px;
+      }
+}
+/* --------------------medium device start------------------------------ */
+@media screen and (min-width:576px) and (max-width:992px) {
+      .teams{
+            flex-direction: column;
+      }
+
+      .our-Features{
+            margin: 20px auto;
+      }
+}
+/* --------------------medium device end------------------------------ */
