@@ -130,6 +130,19 @@ main>section{
 }
 /* --------------------teams will enjoy end------------------------- */
 
+/* --------------------sponsors start------------------------------ */
+.sponsors-info{
+      max-width: 540px;
+      margin: 50px auto;
+}
+.sponsor-companies{
+      display:grid;
+      grid-template-columns: repeat( 5, 1fr);
+}
+.sponsor-companies{
+      filter: grayscale(100%);
+}
+/* --------------------sponsors end------------------------------ */
 
 
 
@@ -146,12 +159,22 @@ main>section{
            flex-direction: column;
       }
 
-      .team-image{
+      .team-image, 
+      .fact-container,
+      .sponsor-companies {
             grid-template-columns: repeat(1, 1fr);
       }
 
       .our-Features{
             margin-left: 20px;
+      }
+      .fact-container {
+            justify-items: center;
+            gap: 24px;
+      }
+      .sponsor-companies{
+            justify-items: center;
+            gap: 50px;
       }
 }
 /* --------------------medium device start------------------------------ */
@@ -163,5 +186,12 @@ main>section{
       .our-Features{
             margin: 20px auto;
       }
+      .sponsor-companies,  .fact-container{
+            grid-template-columns: repeat(2, 1fr);
+            gap: 50px;
+            justify-items: center;
+      }
 }
 /* --------------------medium device end------------------------------ */
+
+
